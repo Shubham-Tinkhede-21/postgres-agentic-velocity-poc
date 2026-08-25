@@ -81,7 +81,3 @@ This POC tests two identical **5,000,000 transaction** datasets across **200,000
 - [`03_benchmark.sql`](03_benchmark.sql): Execution timer, query planner analysis (`EXPLAIN ANALYZE`), and index footprint queries.
 - [`RESULTS.md`](RESULTS.md): Detailed analytical breakdown of findings.
 
----
-
-## 📄 License
-MIT License
