@@ -71,7 +71,6 @@ This POC tests two identical **5,000,000 transaction** datasets across **200,000
    ```bash
    psql -U postgres -d postgres -f 03_benchmark.sql
    ```
-
 ---
 
 ## 📂 Repository Structure
